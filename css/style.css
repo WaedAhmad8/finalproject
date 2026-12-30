@@ -1,0 +1,425 @@
+* {
+     padding: 0;
+     margin: 0;
+     box-sizing: border-box;
+}
+
+body {
+     font-family: 'DM Sans', sans-serif;
+}
+
+h1,
+h2,
+h3,
+.home-description,
+.moment-quote {
+     font-family: 'Cormorant Garamond', serif;
+}
+
+header {
+     position: fixed;
+     top: 0;
+     left: 0;
+     width: 100%;
+     z-index: 10;
+     padding: 18px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     background: linear-gradient(to bottom,
+               rgba(248, 245, 237, 0.9),
+               rgba(248, 245, 237, 0.75),
+               transparent);
+}
+
+ul {
+     display: flex;
+     margin-top: 16px;
+     list-style: none;
+     align-items: center;
+     justify-content: center;
+}
+
+ul li {
+     margin-left: 88px;
+}
+
+ul li a {
+     font-size: 18px;
+     font-weight: 600;
+     color: #3E4632;
+     text-decoration: none;
+     transition: 0.3s;
+}
+
+ul li a:hover {
+     color: #B69A6A;
+     cursor: pointer;
+}
+
+#home {
+     height: 100vh;
+     background: linear-gradient(rgba(0, 0, 0, 0.48),
+               rgba(0, 0, 0, 0.6)),
+          url("../images/2.jpg") center center / cover no-repeat;
+
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+}
+
+#home .home-title {
+     color: #F8F5ED;
+     letter-spacing: 12px;
+     font-weight: bold;
+     font-size: 50px;
+     text-shadow: 0 2px 4px rgba(0, 0, 0, 0.65);
+}
+
+#home .home-description {
+     color: #E5DEC9;
+     margin-top: 10px;
+     opacity: 1;
+     word-spacing: 2px;
+     letter-spacing: 5px;
+     font-size: 22px;
+     text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+#home .btn {
+     margin-top: 20px;
+     padding: 10px 18px;
+     background-color: #B69A6A;
+     color: #23271C;
+     border: none;
+     border-radius: 8px;
+     font-size: 14px;
+     transition: 0.3s;
+}
+
+#home .btn:hover {
+     background-color: #9E8152;
+     color: #F8F5ED;
+}
+
+#why-nostalgia {
+     height: 40vh;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     background: #F3ECE0;
+}
+
+#why-nostalgia span {
+     margin-top: 80px;
+     font-size: 15px;
+     color: #3E4632;
+}
+
+#why-nostalgia .why-title {
+     margin-top: 10px;
+     font-size: 30px;
+     color: #23271C;
+}
+
+#why-nostalgia p:first-of-type {
+     margin: 20px 0 5px;
+}
+
+#why-nostalgia p {
+     color: #3E4632;
+     font-size: 18px;
+}
+
+#why-nostalgia .btn-about {
+     margin-top: 20px;
+     padding: 10px 18px;
+     background-color: #3E4632;
+     color: #F8F5ED;
+     text-decoration: none;
+     font-size: 14px;
+     border-radius: 8px;
+     transition: 0.3s;
+}
+
+#why-nostalgia .btn-about:hover {
+     background-color: #23271C;
+}
+
+#photo {
+     height: 46vh;
+     background: linear-gradient(rgba(0, 0, 0, 0.6),
+               rgba(0, 0, 0, 0.6)),
+          url("../images/1.webp") center 45% / cover no-repeat;
+}
+
+#moments {
+     background-color: #F3ECE0;
+     padding: 75px 20px 65px;
+     text-align: center;
+}
+
+.moments-text {
+     font-family: 'Playfair Display', Georgia, serif;
+     font-size: 30px;
+     font-weight: 500;
+     color: #2B2F24;
+     margin-bottom: 42px;
+}
+
+
+.moment-container {
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     gap: 20px;
+}
+
+.moment-card {
+     width: 360px;
+     height: 200px;
+     padding: 20px;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+     background-color: #F9F5EC;
+     border: 1px solid rgba(182, 154, 106, 0.3);
+     border-radius: 8px;
+     box-shadow: 0 5px 18px rgba(62, 70, 50, 0.08);
+     transition: all 0.5s ease;
+}
+
+.moment-card {
+     transition:
+          transform 0.4s ease,
+          box-shadow 0.4s ease,
+          background-color 0.4s ease,
+          border-color 0.4s ease;
+}
+
+.moment-card.active {
+     transform: translateY(-6px);
+     background-color: #F8F7F4;
+     box-shadow: 0 10px 25px rgba(62, 70, 50, 0.14);
+     border-color: #B69A6A;
+}
+
+.moment-card.next-animation {
+     animation: softShow 0.6s ease;
+}
+
+.moment-card.prev-animation {
+     animation: softShow 0.6s ease;
+}
+
+@keyframes softShow {
+     from {
+          opacity: 0.7;
+          transform: translateY(10px);
+     }
+
+     to {
+          opacity: 1;
+          transform: translateY(0);
+     }
+}
+
+.moment-quote {
+     font-family: 'Playfair Display', Georgia, serif;
+     font-size: 18px;
+     line-height: 1.6;
+     color: #3E4632;
+     margin-bottom: 22px;
+}
+
+.moment-author {
+     font-size: 15px;
+     color: #5A5E4E;
+     letter-spacing: 0.4px;
+}
+
+.moment-buttons {
+     margin-top: 36px;
+     align-items: center;
+     justify-content: center;
+     gap: 20px;
+}
+
+.moment-buttons button {
+     background: transparent;
+     color: #3E4632;
+     border: 1px solid rgba(62, 70, 50, 0.25);
+     border-radius: 50%;
+     width: 42px;
+     height: 42px;
+     font-size: 18px;
+     cursor: pointer;
+     transition: all 0.3s ease;
+}
+
+.moment-buttons button:hover {
+     background-color: #3E4632;
+     color: #F9F5EC;
+     border-color: #3E4632;
+     transform: scale(1.1);
+}
+
+footer {
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+     gap: 12px;
+     background-color: #3E4632;
+     color: #F3ECE0;
+     padding: 20px;
+     text-align: center;
+}
+
+footer .social-icons {
+     margin: 30px 0;
+}
+
+footer .social-icons a {
+     font-size: 15px;
+     margin: 5px;
+     color: #2B3123;
+     background-color: #EFE6D8;
+     padding: 8px 10px;
+     border-radius: 50%;
+     transition: 0.3s;
+}
+
+footer .social-icons a:hover {
+     background-color: #B69A6A;
+     color: #F8F5ED;
+}
+
+footer p {
+     font-size: 14px;
+}
+
+/* Tablet Responsive */
+@media (max-width: 1100px) and (min-width: 769px) {
+
+     .moment-container {
+          flex-wrap: wrap;
+          gap: 25px 20px;
+     }
+
+     .moment-card {
+          width: 300px;
+          flex: 0 0 300px;
+     }
+}
+
+@media (max-width: 768px) {
+
+     header {
+          flex-direction: column;
+          gap: 10px;
+          padding: 12px 16px;
+     }
+
+     header img {
+          width: 170px;
+          height: auto;
+     }
+
+     ul {
+          margin-top: 6px;
+          flex-wrap: wrap;
+          gap: 14px 22px;
+     }
+
+     ul li {
+          margin-left: 0;
+     }
+
+     ul li a {
+          font-size: 14px;
+     }
+
+     #home {
+          padding: 0 18px;
+          text-align: center;
+     }
+
+     #home .home-title {
+          font-size: 36px;
+          letter-spacing: 7px;
+     }
+
+     #home .home-description {
+          font-size: 16px;
+          letter-spacing: 2px;
+     }
+
+     #why-nostalgia {
+          height: auto;
+          padding: 50px 20px;
+          text-align: center;
+     }
+
+     #why-nostalgia span {
+          margin-top: 0;
+     }
+
+     #why-nostalgia p {
+          font-size: 16px;
+     }
+
+
+     #photo {
+          height: 32vh;
+     }
+
+     #moments {
+          padding: 60px 20px 50px;
+     }
+
+     .moments-text {
+          font-size: 28px;
+          padding: 0 16px;
+     }
+
+     .moment-container {
+          min-height: 250px;
+          flex-wrap: wrap;
+     }
+
+     .moment-card {
+          width: 100%;
+          max-width: 360px;
+          height: 200px;
+          padding: 20px;
+     }
+
+     .moment-quote {
+          font-size: 19px;
+     }
+
+     footer {
+          padding: 28px 16px;
+     }
+
+     footer .social-icons {
+          margin: 16px 0;
+     }
+}
+
+/* Reduce Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+     .moment-card.next-animation,
+     .moment-card.prev-animation {
+          animation: none;
+     }
+
+     .moment-card {
+          transition: none;
+     }
+}

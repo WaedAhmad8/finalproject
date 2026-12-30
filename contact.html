@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Contact NOSTALGIA</title>
+
+     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=DM+Sans:wght@400;500;600&display=swap"
+          rel="stylesheet">
+
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+     <link rel="stylesheet" href="css/contact.css">
+</head>
+
+<body>
+
+     <header>
+          <img src="images/logo.png" alt="logo" width="220px" height="70px">
+
+          <nav>
+               <ul>
+                    <li><a href="index.html" target="_blank">HOME</a></li>
+                    <li><a href="destinations.html" target="_blank">DESTINATIONS</a></li>
+                    <li><a href="contact.html">ABOUT US</a></li>
+                    <li><a href="contact.html" target="_blank">CONTACT</a></li>
+               </ul>
+          </nav>
+     </header>
+
+     <main>
+
+          <section id="hero">
+
+               <div class="hero-heading">
+                    <h1>GET IN TOUCH</h1>
+
+                    <h1>Begin Your Next Timeless Journey</h1>
+
+                    <p>
+                         Have a question about our destinations or want to plan a custom trip?
+                         We would love to hear from you.
+                    </p>
+               </div>
+
+               <div id="contact-us">
+
+                    <div class="contact-details">
+
+                         <div class="card">
+
+                              <div class="head">
+                                   <img src="images/14.jpg" alt="Nostalgia Studio" width="600px" height="400px">
+                              </div>
+
+                              <div class="body">
+
+                                   <h2>Contact Details</h2>
+
+                                   <div class="detail-item">
+                                        <i class="fa-regular fa-envelope"></i>
+
+                                        <div>
+                                             <h3>Email Us</h3>
+                                             <p>hello@nostalgia-travel.com</p>
+                                        </div>
+                                   </div>
+
+                                   <div class="detail-item">
+                                        <i class="fa-brands fa-whatsapp"></i>
+
+                                        <div>
+                                             <h3>WhatsApp Us</h3>
+                                             <p>
+                                                  <a href="https://wa.me/972595329146">
+                                                       +972 59-532-9146
+                                                  </a>
+                                             </p>
+                                        </div>
+                                   </div>
+
+                                   <div class="detail-item">
+                                        <i class="fa-solid fa-location-dot"></i>
+
+                                        <div>
+                                             <h3>Our Studio</h3>
+
+                                             <p>
+                                                  Mon - Fri: 9:00 AM - 6:00 PM ·
+                                                  42 Heritage Way, Bath, UK
+                                             </p>
+                                        </div>
+                                   </div>
+
+                                   <p class="reply-note">
+                                        Our travel curators typically reply within 24 hours.
+                                   </p>
+
+                              </div>
+                         </div>
+                    </div>
+
+                    <div class="contact-form">
+
+                         <div class="card">
+
+                              <div class="body">
+
+                                   <h2>Send Us a Message</h2>
+
+                                   <form action="">
+
+                                        <label for="full-name">Full Name</label>
+
+                                        <input
+                                             type="text"
+                                             name="full-name"
+                                             id="full-name"
+                                             placeholder="e.g., Waed Ahmad"
+                                             required
+                                        >
+
+                                        <label for="email">Email Address</label>
+
+                                        <input
+                                             type="email"
+                                             name="email"
+                                             id="email"
+                                             placeholder="e.g., waed@example.com"
+                                             required
+                                        >
+
+                                        <label for="destination">Destination of Interest</label>
+
+                                        <select name="destination" id="destination" required>
+
+                                             <option value="" disabled selected>
+                                                  Choose a destination...
+                                             </option>
+
+                                             <option value="chatsworth">Chatsworth House</option>
+
+                                             <option value="val-dorcia">Val d'Orcia</option>
+
+                                             <option value="eibsee">Eibsee Lake</option>
+
+                                             <option value="como">Varenna, Lake Como</option>
+
+                                             <option value="custom">Custom Journey</option>
+
+                                        </select>
+
+                                        <label for="message">How can we help?</label>
+
+                                        <textarea
+                                             name="message"
+                                             id="message"
+                                             rows="4"
+                                             placeholder="Tell us about your travel plans, desired dates, or questions..."
+                                             required
+                                        ></textarea>
+
+                                        <button type="submit" class="submit-btn">
+                                             SEND MESSAGE &rarr;
+                                        </button>
+
+                                   </form>
+
+                              </div>
+                         </div>
+                    </div>
+
+               </div>
+          </section>
+
+     </main>
+
+     <footer>
+
+          <div class="social-icons">
+
+               <a href="#">
+                    <i class="fa-brands fa-facebook-f"></i>
+               </a>
+
+               <a href="#">
+                    <i class="fa-brands fa-instagram"></i>
+               </a>
+
+               <a href="#">
+                    <i class="fa-brands fa-youtube"></i>
+               </a>
+
+               <a href="#">
+                    <i class="fa-brands fa-linkedin-in"></i>
+               </a>
+
+          </div>
+
+          <p>
+               Discover beautiful places, create unforgettable moments,
+               and let your next journey become a memory worth keeping.
+          </p>
+
+          <p>© 2026 NOSTALGIA. All Rights Reserved.</p>
+
+     </footer>
+
+
+     <!-- JavaScript Form Validation -->
+     <script>
+
+          const contactForm = document.querySelector(".contact-form form");
+
+          contactForm.addEventListener("submit", function (event) {
+
+               // Prevent default form submission
+               event.preventDefault();
+
+               // Get form values
+               const name = document.getElementById("full-name").value.trim();
+
+               const email = document.getElementById("email").value.trim();
+
+               const destination = document.getElementById("destination").value;
+
+               const message = document.getElementById("message").value.trim();
+
+
+               // Check full name
+               if (name === "") {
+                    alert("Please enter your full name.");
+                    return;
+               }
+
+
+               // Check email format
+               const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+               if (!emailPattern.test(email)) {
+                    alert("Please enter a valid email address.");
+                    return;
+               }
+
+
+               // Check destination
+               if (destination === "") {
+                    alert("Please choose a destination.");
+                    return;
+               }
+
+
+               // Check message
+               if (message === "") {
+                    alert("Please enter your message.");
+                    return;
+               }
+
+
+               // Show success message
+               alert("Your message has been submitted successfully!");
+
+
+               // Clear form fields
+               contactForm.reset();
+
+          });
+
+     </script>
+
+</body>
+</html>
